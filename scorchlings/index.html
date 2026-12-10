@@ -56,6 +56,12 @@
   .tier.pro { border-color: var(--accent); }
   .tier .amount { font-family: var(--font-display); font-weight: 800; font-size: 28px; letter-spacing: -.01em; }
   .tier ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15.5px; }
+
+  .release { display: grid; gap: 8px; }
+  .release h3 { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .release h3 .date { font-family: var(--font-mono); font-size: 12px; font-weight: 400; color: var(--muted); }
+  .release p { color: var(--muted); font-size: 16px; }
+  .release ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 16px; }
 </style>
 <link rel="stylesheet" href="/assets/css/nav.css">
 <script src="/assets/js/nav.js" defer></script>
@@ -141,12 +147,35 @@
       <div class="feature"><h3>Chained dragons</h3><p>Two or three dragons linked by a gold chain fly together, but only once they're all at the front of their columns.</p></div>
       <div class="feature"><h3>Mystery and frozen dragons</h3><p>Mystery dragons hide their color until they reach the front. Frozen dragons thaw a little with every dragon you send.</p></div>
       <div class="feature"><h3>Stone walls</h3><p>Fire stops at stone, so walls shield the tiles behind them. Only a Fireball smashes through.</p></div>
-      <div class="feature"><h3>Shades that fool the eye</h3><p>Later pictures fill the whole board and use light and dark shades of the same color, so read carefully before you send a dragon.</p></div>
+      <div class="feature"><h3>Shades that fool the eye</h3><p>Later pictures fill the whole board and use light and dark shades of the same color. Dark shades carry a white dot and light shades a dark ring, on the tiles and on the dragons, so you can tell them apart at a glance.</p></div>
       <div class="feature"><h3>Five power-ups</h3><p>Undo (two free every day), Pluck any dragon from the queue, drop a Fireball anywhere, Unchain a group, or add an Extra Roost. Every level can be won without them.</p></div>
       <div class="feature"><h3>Daily Treasure</h3><p>A gift every day you play, and a hoard chest on Day 7. Miss a day and you start again at Day 1. Your first win each day earns double embers.</p></div>
       <div class="feature"><h3>Hearth Fire</h3><p>You have five lives, and one comes back every 30 minutes. Hearth Fire from the Daily Treasure gives unlimited lives for a while.</p></div>
       <div class="feature"><h3>Game Center</h3><p>Three leaderboards (levels cleared, embers earned and best win streak) and 28 achievements. Bought embers never count.</p></div>
       <div class="feature"><h3>No ads, no tracking</h3><p>No ads, no account and no analytics. Your progress stays on your device, and the game plays fully offline.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="new-h">
+    <div class="section-head">
+      <span class="label">What's new</span>
+      <h2 id="new-h">Latest update</h2>
+    </div>
+    <div class="release">
+      <h3>Version 1.1 <span class="date">December 2026</span></h3>
+      <p>Every color is easier to read, and every level is a bigger picture.</p>
+      <ul>
+        <li>Shade marks: dark shades now carry a white dot and light shades a dark ring, on the tiles and on each dragon. Grey, dark grey and black are easy to tell apart. Finished pictures are shown without the marks.</li>
+        <li>Brighter colors that are easier to tell apart in all 1,000 levels.</li>
+        <li>The black dragon is now as dark as its tiles, and black tiles have a pale rim so they stand out on the board.</li>
+        <li>Bigger pictures: from level 6 on, every picture fills the whole board.</li>
+        <li>Smaller dragons leave more room for the picture, and they are easier to tap.</li>
+        <li>When a dragon leaves its roost, the others slide over to close the gap.</li>
+        <li>Two free undos every day, good in any level.</li>
+        <li>The full game now opens every level after 100, including any levels added later. Level 101 is gentler.</li>
+        <li>Daily Treasure: miss a day and the calendar starts again at Day 1.</li>
+        <li>Refilling all five lives now costs 900 embers.</li>
+      </ul>
     </div>
   </section>
 
