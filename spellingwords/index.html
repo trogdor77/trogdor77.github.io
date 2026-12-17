@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spelling Words: The Game · Rohr Software</title>
+<meta name="description" content="Spelling Words: The Game is an iPhone and iPad spelling game for grades 1 to 6. Kids deliver mail in an animal town, learn words by spelling pattern, and practice this week's school list.">
+<meta property="og:title" content="Spelling Words: The Game">
+<meta property="og:description" content="A spelling game for grades 1 to 6: deliver the mail, learn to spell, and practice this week's school list. No ads, no tracking.">
+<meta property="og:image" content="/assets/images/spellingwords/icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+  :root { --accent: #c4302b; --accent-soft: #fbe6e4; }
+  @media (prefers-color-scheme: dark) { :root { --accent: #ff8a80; --accent-soft: #3a1a19; } }
+
+  .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero .text { display: grid; gap: 16px; justify-items: start; }
+  .hero .appicon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 30px rgba(196, 48, 43, .3); }
+  .hero .phone { justify-self: center; width: min(300px, 100%); height: auto; border-radius: 28px; box-shadow: 0 14px 34px rgba(36, 44, 96, .3); }
+  .price { font-size: 15px; color: var(--muted); }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .hero .phone { width: min(260px, 80%); } }
+
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; counter-reset: step; }
+  .step { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 20px; display: grid; gap: 6px; align-content: start; counter-increment: step; }
+  .step::before { content: "Step " counter(step); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .step p { color: var(--muted); font-size: 15.5px; }
+
+  .routes { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .route { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 16px; display: grid; gap: 6px; align-content: start; position: relative; overflow: hidden; }
+  .route::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: repeating-linear-gradient(135deg, #d8332c 0 12px, #fff 12px 18px, #2e74be 18px 30px, #fff 30px 36px); }
+  .route .n { font-family: var(--font-mono); font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .route .t { font-weight: 700; font-size: 18px; }
+  .route .d { font-size: 14px; color: var(--muted); line-height: 1.45; }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 40px; }
+  .feature { display: grid; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .feature p { color: var(--muted); font-size: 15.5px; }
+
+  .shots { display: flex; gap: 18px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
+  .shots figure { margin: 0; flex: 0 0 210px; scroll-snap-align: start; display: grid; gap: 8px; align-content: start; }
+  .shots.tablet figure { flex-basis: min(330px, 78%); }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 10px 24px rgba(36, 44, 96, .22); }
+  .shots figcaption { font-size: 14px; color: var(--muted); }
+  @media (prefers-reduced-motion: no-preference) { .shots { scroll-behavior: smooth; } }
+
+  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .tier { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 22px; display: grid; gap: 10px; align-content: start; }
+  .tier.pro { border-color: var(--accent); }
+  .tier .amount { font-family: var(--font-display); font-weight: 800; font-size: 28px; letter-spacing: -.01em; }
+  .tier ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15.5px; }
+</style>
+<link rel="stylesheet" href="/assets/css/nav.css">
+<script src="/assets/js/nav.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" id="site-nav" aria-label="Main">
+  <div class="wrap nav-bar">
+    <a class="brand" href="/"><img src="/assets/images/logo/logo.svg" alt="" width="36" height="36"><span>Rohr Software</span></a>
+    <ul class="nav-links">
+      <li><a href="/#apps">Products</a></li>
+      <li><a href="/meduo/">Meduo</a></li>
+      <li><a href="/support/">Support</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="text">
+      <img class="appicon" src="/assets/images/spellingwords/icon-512.png" alt="Spelling Words: The Game app icon: a fox in a mail carrier's cap on a postage stamp">
+      <span class="label">Coming soon for iPhone and iPad</span>
+      <h1>Spelling Words: The Game</h1>
+      <p class="lede">A spelling game for grades 1 to 6. Kids are the new mail carrier in a town of animals: every word is a letter to deliver, every house is a spelling pattern, and this week's school list arrives as a Special Delivery.</p>
+      <div class="actions">
+        <a class="btn" href="/spellingwords/press/">Press kit</a>
+        <a class="btn secondary" href="/spellingwords/privacy/">Privacy policy</a>
+      </div>
+      <p class="price">Free to start · 14-day free trial of everything · iOS 17 or later · Works offline</p>
+    </div>
+    <img class="phone" src="/assets/images/spellingwords/store/iphone-map.jpg" alt="The Riverside route map with houses for ai and ay, ee and ea, and oa and ow, a river, a bridge, and the fox carrier on the road" width="660" height="1434">
+  </header>
+
+  <section aria-labelledby="story-h">
+    <div class="section-head">
+      <span class="label">Why Spelling Words</span>
+      <h2 id="story-h">Remembered, not just answered</h2>
+    </div>
+    <div class="prose">
+      <p>Spelling a word right once, right after hearing it, is not the same as knowing it. In Spelling Words a word is learned only when it has been spelled from memory on three different days, and learned words come back for a checkup weeks later.</p>
+      <p>A miss is never a buzzer. The game says what was right first, then helps with the one part that was not, and the word comes back a few letters later. Speed never counts: slow and careful is what good spelling looks like.</p>
+      <p>It is the sibling of <a href="/mathfacts/">Math Facts: The Game</a>, with the same chunky buttons, stars toward real rewards, a Grown-ups area, and no ads, accounts, or analytics.</p>
+      <p class="muted">Alexander Rohr, developer</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="play-h">
+    <div class="section-head">
+      <span class="label">How it plays</span>
+      <h2 id="play-h">Ten letters to deliver</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Hear the word</h3><p>Each word is read as word, sentence, word, with buttons to hear either one again.</p></div>
+      <div class="step"><h3>Spell it</h3><p>New words start with letter tiles. Once a word is familiar, it is typed on the game's own keyboard, with no autocorrect.</p></div>
+      <div class="step"><h3>Learn from a miss</h3><p>A first miss marks the part to fix. A second shows the word sound by sound, its tricky part in red, and a tip to remember it.</p></div>
+      <div class="step"><h3>Earn postmarks and stamps</h3><p>A word right on the first try earns a postmark, one a day. Three postmarks earn its stamp in the album.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="routes-h">
+    <div class="section-head">
+      <span class="label">Six routes</span>
+      <h2 id="routes-h">One route for each grade</h2>
+    </div>
+    <p class="muted">Each route has five houses, and each house is one spelling pattern with 8 words and an animal waiting for mail. When all of a house's words are learned, its resident becomes a pen pal and writes back a short, funny letter.</p>
+    <div class="routes">
+      <div class="route"><span class="n">GRADE 1</span><div class="t">Village Lane</div><div class="d">Short words, sh, ch and th, blends, silent e, and words to know by heart.</div></div>
+      <div class="route"><span class="n">GRADE 2</span><div class="t">Riverside</div><div class="d">ai and ay, ee and ea, oa and ow, ar and or, and er, ir and ur.</div></div>
+      <div class="route"><span class="n">GRADE 3</span><div class="t">Hilltop</div><div class="d">igh and y, ou and ow, oi and oy, soft c and g, and adding ing.</div></div>
+      <div class="route"><span class="n">GRADE 4</span><div class="t">Harbor City</div><div class="d">Silent letters, le, el and al, un, re and dis, changing y to i, and sound-alikes.</div></div>
+      <div class="route"><span class="n">GRADE 5</span><div class="t">The Night Train</div><div class="d">tion and sion, able and ible, ie or ei, words ending in ous, and ant and ent.</div></div>
+      <div class="route"><span class="n">GRADE 6</span><div class="t">Airmail</div><div class="d">Greek roots, Latin roots, double-letter traps, borrowed words, and words people often miss.</div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="feat-h">
+    <div class="section-head">
+      <span class="label">Features</span>
+      <h2 id="feat-h">Made for words that stick</h2>
+    </div>
+    <div class="features">
+      <div class="feature"><h3>240 words, written for this game</h3><p>Every built-in word has its letter groups by sound, its tricky part, a tip, and its own short sentence at the grade's reading level.</p></div>
+      <div class="feature"><h3>This week's school list</h3><p>A grown-up types in the list, up to 25 words, with the test date. It arrives as a Special Delivery parcel with the days left until the test.</p></div>
+      <div class="feature"><h3>Split tests</h3><p>If the teacher tests part of a list at a time, the game practices only the part that is up next, and moves on after each test.</p></div>
+      <div class="feature"><h3>Spots the kind of mistake</h3><p>&ldquo;It sounds right. This long a is spelled another way.&rdquo; &ldquo;All the right letters! Two of them traded places.&rdquo; &ldquo;So close. One letter needs a twin.&rdquo; Each miss gets help for what actually went wrong.</p></div>
+      <div class="feature"><h3>Rain Smudge</h3><p>Rain washed out the tricky part of a word. Pick what belongs there from four choices.</p></div>
+      <div class="feature"><h3>Mix-up Mail</h3><p>Find and fix the misspelled part of a word. It uses only words a child has already spelled right, always ends on the right spelling, and a grown-up can turn it off.</p></div>
+      <div class="feature"><h3>Checkups</h3><p>Learned words come back after a week, three weeks, and two months, so they are remembered long after the test.</p></div>
+      <div class="feature"><h3>Pen pals and stamps</h3><p>30 pen pals with letters to read, and a stamp album that fills in as words are learned.</p></div>
+      <div class="feature"><h3>53 achievements</h3><p>Badges for stamps, pen pals, routes, school words, streaks, and practice, each showing how close it is. None of them measure speed.</p></div>
+      <div class="feature"><h3>Real rewards</h3><p>Grown-ups set rewards like an ice cream trip. Children earn 1 to 3 stars a round and choose where to put them.</p></div>
+      <div class="feature"><h3>A carrier for each child</h3><p>Every child picks an animal and a grade, and has their own words, stamps, and settings.</p></div>
+      <div class="feature"><h3>Made for iPhone and iPad</h3><p>Portrait on iPhone, and portrait or landscape on iPad. Everything stays on your device, and it works offline.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="shots-h">
+    <div class="section-head">
+      <span class="label">On iPhone</span>
+      <h2 id="shots-h">A look inside</h2>
+    </div>
+    <div class="shots" tabindex="0" aria-label="iPhone screenshots, scroll sideways">
+      <figure><img src="/assets/images/spellingwords/store/iphone-map.jpg" alt="The Riverside route map with houses for ai and ay, ee and ea, and oa and ow, a river, a bridge, and the fox carrier on the road" width="660" height="1434" loading="lazy"><figcaption>Deliver mail, learn to spell</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-typing.jpg" alt="An Address It envelope with the word being typed on the game's own keyboard, with Word and Sentence buttons" width="660" height="1434" loading="lazy"><figcaption>Hear it, then spell it</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-miss.jpg" alt="Show me how for snow, with the letters s, n and a red ow, and a tip that oa and ow both say long o" width="660" height="1434" loading="lazy"><figcaption>A miss is no big deal</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-tiles.jpg" alt="Sort the Mail, building a word from colorful letter tiles that include a few extras" width="660" height="1434" loading="lazy"><figcaption>Letter tiles for new words</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-album.jpg" alt="The stamp album with stamps for learned words" width="660" height="1434" loading="lazy"><figcaption>Three good days earn a stamp</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-penpal.jpg" alt="A short, funny letter from Gail Snail, a pen pal on the route" width="660" height="1434" loading="lazy"><figcaption>Neighbors write back</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-list.jpg" alt="Meet the letter for knight from a school list, shown in sound boxes kn, igh and t" width="660" height="1434" loading="lazy"><figcaption>Add this week's school list</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-smudge.jpg" alt="Rain Smudge, finishing a rain-smudged word by picking ai, ay, a or ea" width="660" height="1434" loading="lazy"><figcaption>More ways to practice</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-office.jpg" alt="The post office with a Special Delivery parcel, stars, and rewards a grown-up set" width="660" height="1434" loading="lazy"><figcaption>Stars toward real rewards</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-settings.jpg" alt="A grown-up's settings for how a child practices: tiles, letters in a round, a slower voice, and an ABC keyboard" width="660" height="1434" loading="lazy"><figcaption>Help without a label</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-mixup.jpg" alt="Mix-up Mail, finding the misspelled part of the word dream" width="660" height="1434" loading="lazy"><figcaption>Find the mix-up</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-achievements.jpg" alt="The achievements list with earned and locked badges in groups" width="660" height="1434" loading="lazy"><figcaption>53 badges to collect</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/iphone-title.jpg" alt="The Spelling Words title screen" width="660" height="1434" loading="lazy"><figcaption>Spelling words, made into a game</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="ipad-h">
+    <div class="section-head">
+      <span class="label">On iPad</span>
+      <h2 id="ipad-h">The whole town, bigger</h2>
+    </div>
+    <div class="shots tablet" tabindex="0" aria-label="iPad screenshots, scroll sideways">
+      <figure><img src="/assets/images/spellingwords/store/ipad-map.jpg" alt="The Riverside route map on iPad, with houses, a river, and the fox carrier" width="1200" height="1600" loading="lazy"><figcaption>Deliver mail, learn to spell</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-typing.jpg" alt="An Address It envelope on iPad, with the game's own keyboard" width="1200" height="1600" loading="lazy"><figcaption>Hear it, then spell it</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-miss.jpg" alt="Show me how for teacher on iPad, with the ea in red and a tip" width="1200" height="1600" loading="lazy"><figcaption>A miss is no big deal</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-tiles.jpg" alt="Sort the Mail on iPad, building a word from letter tiles" width="1200" height="1600" loading="lazy"><figcaption>Letter tiles for new words</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-album.jpg" alt="The stamp album on iPad" width="1200" height="1600" loading="lazy"><figcaption>Three good days earn a stamp</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-penpal.jpg" alt="A pen pal letter on iPad" width="1200" height="1600" loading="lazy"><figcaption>Neighbors write back</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-list.jpg" alt="Meet the letter for a school list word on iPad" width="1200" height="1600" loading="lazy"><figcaption>Add this week's school list</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-smudge.jpg" alt="Rain Smudge on iPad, picking the missing part of a word" width="1200" height="1600" loading="lazy"><figcaption>More ways to practice</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-office.jpg" alt="The post office on iPad with stars and rewards" width="1200" height="1600" loading="lazy"><figcaption>Stars toward real rewards</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-settings.jpg" alt="A child's settings in the Grown-ups area on iPad, with rewards, word progress, and how they practice" width="1200" height="1600" loading="lazy"><figcaption>Help without a label</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-achievements.jpg" alt="The achievements list on iPad" width="1200" height="1600" loading="lazy"><figcaption>53 badges to collect</figcaption></figure>
+      <figure><img src="/assets/images/spellingwords/store/ipad-title.jpg" alt="The Spelling Words title screen on iPad" width="1200" height="1600" loading="lazy"><figcaption>Spelling words, made into a game</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="grown-h">
+    <div class="section-head">
+      <span class="label">For grown-ups</span>
+      <h2 id="grown-h">Help without a label</h2>
+    </div>
+    <div class="features">
+      <div class="feature"><h3>How each child practices</h3><p>Tiles then typing, tiles only, or typing only. Rounds of 5, 10, or 15 letters, and 2, 4, or 6 new words at once.</p></div>
+      <div class="feature"><h3>Easier to hear and read</h3><p>Instructions and tips read aloud, a slower voice, and a keyboard in ABC order. They can help any child who finds spelling hard, including children with dyslexia, and the game looks the same with them on.</p></div>
+      <div class="feature"><h3>Word progress</h3><p>See each word's postmarks, which words are learned, and which keep tripping a child up.</p></div>
+      <div class="feature"><h3>Behind a parental gate</h3><p>The Grown-ups area, the purchase screen, and links out of the app are behind a gate: type a big number from its spelled-out words. Children never see prices or buy buttons.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="price-h">
+    <div class="section-head">
+      <span class="label">Pricing</span>
+      <h2 id="price-h">Free to start, with a free trial of everything</h2>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Free</h3>
+        <p class="amount">$0</p>
+        <ul>
+          <li>One player</li>
+          <li>The first two houses on every route, so every grade has words to learn</li>
+          <li>One school list at a time, the one with the next test</li>
+          <li>Rain Smudge, Mix-up Mail, stamps, pen pal letters, achievements, and rewards</li>
+        </ul>
+      </div>
+      <div class="tier">
+        <h3>14-day free trial</h3>
+        <p class="amount">$0</p>
+        <ul>
+          <li>Everything in the full version for 14 days</li>
+          <li>No payment needed, and nothing renews</li>
+          <li>When it ends, the game goes back to the free version and nothing is lost</li>
+        </ul>
+      </div>
+      <div class="tier pro">
+        <h3>Full version</h3>
+        <p class="amount">$19.99 <span class="muted" style="font-size:15px;font-weight:600">once, or $0.99 a month</span></p>
+        <ul>
+          <li>Every house on every route: all 30 houses, 240 words, and 30 pen pals</li>
+          <li>A player for every child</li>
+          <li>Practice on every school list at once</li>
+          <li>Both options use Family Sharing, so one purchase covers the family</li>
+          <li>The monthly plan renews until you cancel in your Apple Account settings</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="font-size:14px">Prices shown are in US dollars. The App Store shows the price for your country at purchase.</p>
+  </section>
+
+  <section aria-labelledby="priv-h">
+    <div class="section-head">
+      <span class="label">Privacy</span>
+      <h2 id="priv-h">Stays on your device</h2>
+    </div>
+    <div class="prose">
+      <p>Spelling Words has no account, no ads, no third-party analytics, and no servers of its own. Player names, school lists, and progress stay on your device, and words are read aloud by the device's own voice. The game never listens or records.</p>
+      <p><a href="/spellingwords/privacy/">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="more-h">
+    <div class="section-head">
+      <span class="label">More</span>
+      <h2 id="more-h">Questions, press, and support</h2>
+    </div>
+    <div class="actions">
+      <a class="btn secondary" href="/support/">Get support</a>
+      <a class="btn secondary" href="/spellingwords/press/">Press kit</a>
+      <a class="btn secondary" href="/spellingwords/privacy/">Privacy policy</a>
+      <a class="btn secondary" href="/spellingwords/terms/">Terms</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Alexander Rohr</span>
+    <span><a href="/">Rohr Software</a> · <a href="/support/">Support</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
