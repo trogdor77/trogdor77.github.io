@@ -3,20 +3,18 @@
 (function () {
   const PLATFORMS = [
     {
-      name: "iPhone & iPad",
+      name: "Home & Family",
       apps: [
         { name: "Meduo", blurb: "Family health records", href: "/meduo/", icon: "/assets/images/icons/meduo.png" },
         { name: "BudgetXP+", blurb: "Personal finance", href: "/budgetxp/", icon: "/assets/images/icons/budgetxp-personal-finance.jpg" },
         { name: "MealBound", blurb: "Meal planning and grocery lists", href: "/mealbound/", icon: "/assets/images/icons/mealbound.jpg" },
-        { name: "Math Facts", blurb: "Math practice for kids", href: "/mathfacts/", icon: "/assets/images/icons/mathfacts.png" },
-        { name: "Spelling Words", blurb: "Spelling practice for kids, coming soon", href: "/spellingwords/", icon: "/assets/images/icons/spellingwords.png" },
       ],
     },
     {
-      name: "Mac",
+      name: "Educational",
       apps: [
-        { name: "BudgetXP+ Desktop", blurb: "Personal finance for macOS", href: "/budgetxp/desktop/", icon: "/assets/images/icons/budgetxp-personal-finance.jpg" },
-        { name: "Scumble", blurb: "Layered image editor for macOS", href: "/scumble/", icon: "/assets/images/icons/scumble.png" },
+        { name: "Math Facts", blurb: "Math practice for kids", href: "/mathfacts/", icon: "/assets/images/icons/mathfacts.png" },
+        { name: "Spelling Words", blurb: "Spelling practice for kids, coming soon", href: "/spellingwords/", icon: "/assets/images/icons/spellingwords.png" },
       ],
     },
     {
@@ -26,6 +24,13 @@
         { name: "Land the Plane", blurb: "Slingshot landing game", href: "/landtheplane/", icon: "/assets/images/icons/landtheplane.png" },
         { name: "Take the Crown", blurb: "Action RPG, coming soon", href: "/takethecrown/", icon: "/assets/images/icons/takethecrown.png" },
         { name: "Scorchlings", blurb: "Dragon pixel puzzle", href: "/scorchlings/", icon: "/assets/images/icons/scorchlings.png" },
+      ],
+    },
+    {
+      name: "Mac",
+      apps: [
+        { name: "BudgetXP+ Desktop", blurb: "Personal finance for macOS", href: "/budgetxp/desktop/", icon: "/assets/images/icons/budgetxp-personal-finance.jpg" },
+        { name: "Scumble", blurb: "Layered image editor for macOS", href: "/scumble/", icon: "/assets/images/icons/scumble.png" },
       ],
     },
     // {
