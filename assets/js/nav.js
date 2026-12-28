@@ -14,7 +14,7 @@
       name: "Educational",
       apps: [
         { name: "Math Facts", blurb: "Math practice for kids", href: "/mathfacts/", icon: "/assets/images/icons/mathfacts.png" },
-        { name: "Spelling Words", blurb: "Spelling practice for kids, coming soon", href: "/spellingwords/", icon: "/assets/images/icons/spellingwords.png" },
+        { name: "Spelling Words", blurb: "Spelling practice for kids", href: "/spellingwords/", icon: "/assets/images/icons/spellingwords.png" },
       ],
     },
     {
