@@ -24,6 +24,7 @@
         { name: "Land the Plane", blurb: "Slingshot landing game", href: "/landtheplane/", icon: "/assets/images/icons/landtheplane.png" },
         { name: "Take the Crown", blurb: "Side-scrolling action RPG", href: "/takethecrown/", icon: "/assets/images/icons/takethecrown.png" },
         { name: "Scorchlings", blurb: "Dragon pixel puzzle", href: "/scorchlings/", icon: "/assets/images/icons/scorchlings.png" },
+        { name: "Scrambled Dragons", blurb: "Dragon egg shooter, coming soon", href: "/scrambleddragons/", icon: "/assets/images/icons/scrambleddragons.png" },
       ],
     },
     {

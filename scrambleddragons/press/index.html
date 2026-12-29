@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrambled Dragons Press Kit · Rohr Software</title>
+<meta name="description" content="Press kit for Scrambled Dragons, a match three egg shooter for iPhone and iPad with goblins, dragon eggs and a frying pan.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column, recolored as a goblin's kitchen: egg yolk on cream, stove brown at night. */
+:root {
+  --bg: #fffaf0;
+  --surface: #ffffff;
+  --ink: #2b1a0c;
+  --muted: #6b5844;
+  --rule: #eedfc4;
+  --accent: #8f5200;
+  --accent-soft: #fdf0d0;
+  --font-display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c120a; --surface: #2a1c11; --ink: #fbf1e0; --muted: #cdb79a; --rule: #47331f;
+    --accent: #ffd45a; --accent-soft: #3a2a08;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1c120a; --surface: #2a1c11; --ink: #fbf1e0; --muted: #cdb79a; --rule: #47331f;
+  --accent: #ffd45a; --accent-soft: #3a2a08;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 17px; line-height: 1.6;
+  padding: 0 20px;
+}
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 48px 72px; display: grid; gap: 72px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h2 { font-size: 30px; font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 18px; font-weight: 700; }
+p { margin: 0; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.label {
+  font-family: var(--font-mono); font-size: 12px; font-weight: 500;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+section { display: grid; gap: 24px; }
+.section-head { display: grid; gap: 8px; border-top: 2px solid var(--ink); padding-top: 14px; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; }
+.hero img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 10px 30px rgba(143, 82, 0, .32); }
+.hero h1 { font-size: clamp(44px, 8vw, 72px); font-weight: 800; letter-spacing: -.03em; }
+.hero .tagline { font-size: 21px; color: var(--muted); margin-top: 6px; max-width: 36ch; }
+.hero .meta { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+@media (max-width: 560px) {
+  .hero { grid-template-columns: 1fr; gap: 18px; }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; }
+}
+
+/* Story */
+.story-text { display: grid; gap: 16px; max-width: 62ch; }
+.story-text p:first-child { font-size: 21px; line-height: 1.5; }
+.byline { color: var(--muted); font-style: italic; }
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; counter-reset: step; }
+.step { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; display: grid; gap: 6px; align-content: start; counter-increment: step; }
+.step::before { content: "Step " counter(step); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.step p { color: var(--muted); font-size: 15.5px; }
+
+/* World grid */
+.worlds { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.world { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 14px; display: grid; gap: 4px; align-content: start; }
+.world .n { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+.world .t { font-weight: 700; }
+.world .d { font-size: 14px; color: var(--muted); line-height: 1.4; }
+.world.free { border-color: var(--accent); }
+.world.free .n { color: var(--accent); }
+
+/* Features */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 40px; }
+.feature { display: grid; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.feature p { color: var(--muted); font-size: 15.5px; }
+
+/* Screenshots */
+.shots { display: flex; gap: 18px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
+.shots figure { margin: 0; flex: 0 0 min(520px, 86%); scroll-snap-align: start; display: grid; gap: 8px; align-content: start; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 10px 24px rgba(30, 16, 50, .22); }
+.shots a { display: block; }
+.shots.tablet figure { flex-basis: min(400px, 82%); }
+.shots figcaption { font-size: 14px; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .shots { scroll-behavior: smooth; } }
+
+/* Assets */
+.assets { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.assets img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 8px 20px rgba(20, 35, 58, .2); }
+.assets .links { display: grid; gap: 8px; flex: 1 1 280px; }
+
+/* Copy blocks */
+.copyblocks { display: grid; gap: 16px; }
+.copy {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 12px;
+  padding: 18px 20px; display: grid; gap: 10px;
+}
+.copy-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.copy p { font-size: 16px; }
+.copy button {
+  font: 600 13px var(--font-body); color: var(--accent); background: var(--accent-soft);
+  border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer;
+}
+.copy button:hover { filter: brightness(.96); }
+
+/* Fact sheet */
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+.fact { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 16px; }
+.fact .label { padding-top: 3px; }
+@media (max-width: 760px) { .facts { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .fact { grid-template-columns: 1fr; gap: 2px; } }
+
+.contact { display: grid; gap: 10px; }
+.contact .email { font-family: var(--font-mono); font-size: 18px; user-select: all; }
+footer { color: var(--muted); font-size: 14px; }
+</style>
+<link rel="stylesheet" href="/assets/css/nav.css">
+<script src="/assets/js/nav.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" id="site-nav" aria-label="Main">
+  <div class="wrap nav-bar">
+    <a class="brand" href="/"><img src="/assets/images/logo/logo.svg" alt="" width="36" height="36"><span>Rohr Software</span></a>
+    <ul class="nav-links">
+      <li><a href="/#apps">Products</a></li>
+      <li><a href="/meduo/">Meduo</a></li>
+      <li><a href="/support/">Support</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <img src="/assets/images/scrambleddragons/icon-512.png" alt="Scrambled Dragons app icon">
+    <div>
+      <span class="label">Press kit</span>
+      <h1>Scrambled Dragons</h1>
+      <p class="tagline">Hatch the eggs before the goblin makes breakfast. 100 levels, ten silly bosses, and no ads, ever.</p>
+      <div class="meta">
+        <span class="label">iPhone &amp; iPad</span>
+        <span class="label">iOS 17+</span>
+        <span class="label">Coming soon to the App Store</span>
+        <a href="/scrambleddragons/" class="label">Product page</a>
+      </div>
+    </div>
+  </header>
+
+  <section aria-labelledby="story-h">
+    <div class="section-head">
+      <span class="label">The recipe</span>
+      <h2 id="story-h">What Scrambled Dragons is</h2>
+    </div>
+    <div class="story-text">
+      <p>A goblin chef is rolling a line of stolen dragon eggs to his frying pan. Players slide a pair of golden dragon wings along the bottom of the screen, shoot eggs into the line, and match three of a color to hatch them before breakfast.</p>
+      <p>Every one of the 100 levels has a track of its own, and difficulty comes from a computer player that plays each level hundreds of times to set how fast the line should move. All of the art is drawn in code. The game is free to start, the rest is a single purchase, and there are no ads.</p>
+      <p class="byline">Alexander Rohr, founder and developer</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="play-h">
+    <div class="section-head">
+      <span class="label">The method</span>
+      <h2 id="play-h">How it plays</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Slide and shoot</h3><p>Slide anywhere to move the wings along the bottom. Tap the board to shoot the egg straight up.</p></div>
+      <div class="step"><h3>Swap your egg</h3><p>Tap the launcher to trade the loaded egg for the next one.</p></div>
+      <div class="step"><h3>Match three</h3><p>Three or more of a color in a row hatch and fly away. If the colors on both sides of the gap match, the line rolls back together for a combo.</p></div>
+      <div class="step"><h3>Beat the pan</h3><p>Hatch every egg to win. One egg in the pan loses the level.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="worlds-h">
+    <div class="section-head">
+      <span class="label">The map</span>
+      <h2 id="worlds-h">Ten places, 100 levels</h2>
+    </div>
+    <div class="worlds">
+      <div class="world free"><span class="n">STAGE 1 · FREE</span><div class="t">Goblin Kitchen</div><div class="d">Pots, onions and easy curves</div></div>
+      <div class="world free"><span class="n">STAGE 2 · FREE</span><div class="t">Mossy Hollow</div><div class="d">Spirals, and eggs under moss</div></div>
+      <div class="world free"><span class="n">STAGE 3 · FREE</span><div class="t">Pumpkin Patch</div><div class="d">Plowed rows and the first bridges</div></div>
+      <div class="world"><span class="n">STAGE 4</span><div class="t">Bubbling Bog</div><div class="d">Loops over loops in the swamp</div></div>
+      <div class="world"><span class="n">STAGE 5</span><div class="t">Goblin Mines</div><div class="d">Tunnels, and eggs in iron shells</div></div>
+      <div class="world"><span class="n">STAGE 6</span><div class="t">Moonlit Caves</div><div class="d">Crystals, bats, bridges and tunnels</div></div>
+      <div class="world"><span class="n">STAGE 7</span><div class="t">Frozen Pantry</div><div class="d">Tall waves of ice and jam</div></div>
+      <div class="world"><span class="n">STAGE 8</span><div class="t">Viking Fjord</div><div class="d">Two goblins and one pan</div></div>
+      <div class="world"><span class="n">STAGE 9</span><div class="t">Cinder Peak</div><div class="d">Volcanoes, bridges and two lines</div></div>
+      <div class="world"><span class="n">STAGE 10</span><div class="t">Dragon Roost</div><div class="d">Home, up in the clouds</div></div>
+    </div>
+    <p class="label" style="text-transform:none;letter-spacing:normal;font-size:14px">Each place has ten levels and ends with a boss. The first three places are free.</p>
+  </section>
+
+  <section aria-labelledby="feat-h">
+    <div class="section-head">
+      <span class="label">The ingredients</span>
+      <h2 id="feat-h">What it does</h2>
+    </div>
+    <div class="features">
+      <div class="feature"><h3>100 levels, no repeated tracks</h3><p>Bridges, overpasses and tunnels, and later on two goblins pushing two lines to one pan.</p></div>
+      <div class="feature"><h3>Combos and prizes</h3><p>Falling coins, gems for matches of four or more, and rainbow eggs that match any color.</p></div>
+      <div class="feature"><h3>Power-ups and helpers</h3><p>Fireball, Lightning and Goblin Nap, plus blue hatchlings that freeze the line and green ones that push it back.</p></div>
+      <div class="feature"><h3>Ten bosses</h3><p>Chef Grumblegut, Old Mossbeard, Lord Gourd, Queen Slurp, Big Pickaxe, Count Grumpula, Frosty Knuckles, The Butterbeard Twins, The Scorch Brothers and King Omelette. All of them are sore losers.</p></div>
+      <div class="feature"><h3>Daily Egg, Endless and an album</h3><p>One level a day that is the same for everybody, an endless mode with a Game Center leaderboard, and 24 rare dragons to collect.</p></div>
+      <div class="feature"><h3>Made to be comfortable</h3><p>A pattern on every egg color, a calm motion setting, no ads, no account and no analytics.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="shots-h">
+    <div class="section-head">
+      <span class="label">Scenes</span>
+      <h2 id="shots-h">Screenshots</h2>
+    </div>
+    <p class="label" style="text-transform:none;letter-spacing:normal;font-size:14px">Click any image to download the full-resolution PNG. iPhone files are 2868 x 1320, iPad files are 2752 x 2064.</p>
+    <div class="shots" tabindex="0" aria-label="iPhone screenshots, scroll sideways">
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-match.png" download><img src="/assets/images/scrambleddragons/store/iphone-match.jpg" alt="Level 3-6 in the Pumpkin Patch: a match sets off a combo, and baby dragons burst out of the line of eggs." width="1600" height="736" loading="lazy"></a><figcaption>Match 3, hatch a dragon!</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-boss.png" download><img src="/assets/images/scrambleddragons/store/iphone-boss.jpg" alt="Level 10-10 at the Dragon Roost: King Omelette, a goblin in a fried egg crown, pushes a long line of eggs through the clouds." width="1600" height="736" loading="lazy"></a><figcaption>Beat the goblin bosses</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-map.png" download><img src="/assets/images/scrambleddragons/store/iphone-map.jpg" alt="The island map, with a path from the Goblin Kitchen to the Dragon Roost and the ten levels of Moonlit Caves along the bottom." width="1600" height="736" loading="lazy"></a><figcaption>100 levels in 10 places</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-power.png" download><img src="/assets/images/scrambleddragons/store/iphone-power.jpg" alt="Level 6-3 in the Moonlit Caves: a bolt of lightning shoots up from the launcher and hatches the eggs in its way." width="1600" height="736" loading="lazy"></a><figcaption>Fire, lightning, goblin naps</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-album.png" download><img src="/assets/images/scrambleddragons/store/iphone-album.jpg" alt="The Dragon Album with 16 of 24 rare dragons found, among them Biscuit, Pepper and Gourdon." width="1600" height="736" loading="lazy"></a><figcaption>Collect 24 rare dragons</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-tantrum.png" download><img src="/assets/images/scrambleddragons/store/iphone-tantrum.jpg" alt="Level 1-10 in the Goblin Kitchen: a goblin, red with rage, stomps on his own chef hat after every egg has hatched." width="1600" height="736" loading="lazy"></a><figcaption>Goblins are sore losers</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-iron.png" download><img src="/assets/images/scrambleddragons/store/iphone-iron.jpg" alt="Level 7-4 in the Frozen Pantry: an egg in an iron shell cracks among snowmen and jars of jam." width="1600" height="736" loading="lazy"></a><figcaption>Crack the iron shells</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-duo.png" download><img src="/assets/images/scrambleddragons/store/iphone-duo.jpg" alt="Level 8-10 in the Viking Fjord: two bearded goblins in horned helmets push two lines of eggs to one frying pan." width="1600" height="736" loading="lazy"></a><figcaption>Two goblins, one pan</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-launchers.png" download><img src="/assets/images/scrambleddragons/store/iphone-launchers.jpg" alt="The Launchers screen with seven sets of wings: Golden Dragon, Frost, Phoenix, Bat, Butterfly, Twin Dragon and Clockwork." width="1600" height="736" loading="lazy"></a><figcaption>Pick your wings</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/iphone-daily.png" download><img src="/assets/images/scrambleddragons/store/iphone-daily.jpg" alt="The title screen: a goblin chef rolls a line of dragon eggs to his frying pan, with buttons for the Daily Egg, Endless, the Album and more." width="1600" height="736" loading="lazy"></a><figcaption>A new egg hunt every day</figcaption></figure>
+    </div>
+    <div class="shots tablet" tabindex="0" aria-label="iPad screenshots, scroll sideways">
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-match.png" download><img src="/assets/images/scrambleddragons/store/ipad-match.jpg" alt="Level 3-6 in the Pumpkin Patch: a match sets off a combo, and baby dragons burst out of the line of eggs." width="1200" height="900" loading="lazy"></a><figcaption>Match 3, hatch a dragon!</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-boss.png" download><img src="/assets/images/scrambleddragons/store/ipad-boss.jpg" alt="Level 10-10 at the Dragon Roost: King Omelette, a goblin in a fried egg crown, pushes a long line of eggs through the clouds." width="1200" height="900" loading="lazy"></a><figcaption>Beat the goblin bosses</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-map.png" download><img src="/assets/images/scrambleddragons/store/ipad-map.jpg" alt="The island map, with a path from the Goblin Kitchen to the Dragon Roost and the ten levels of Moonlit Caves along the bottom." width="1200" height="900" loading="lazy"></a><figcaption>100 levels in 10 places</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-power.png" download><img src="/assets/images/scrambleddragons/store/ipad-power.jpg" alt="Level 6-3 in the Moonlit Caves: a bolt of lightning shoots up from the launcher and hatches the eggs in its way." width="1200" height="900" loading="lazy"></a><figcaption>Fire, lightning, goblin naps</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-album.png" download><img src="/assets/images/scrambleddragons/store/ipad-album.jpg" alt="The Dragon Album with 16 of 24 rare dragons found, among them Biscuit, Pepper and Gourdon." width="1200" height="900" loading="lazy"></a><figcaption>Collect 24 rare dragons</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-tantrum.png" download><img src="/assets/images/scrambleddragons/store/ipad-tantrum.jpg" alt="Level 1-10 in the Goblin Kitchen: a goblin, red with rage, stomps on his own chef hat after every egg has hatched." width="1200" height="900" loading="lazy"></a><figcaption>Goblins are sore losers</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-iron.png" download><img src="/assets/images/scrambleddragons/store/ipad-iron.jpg" alt="Level 7-4 in the Frozen Pantry: an egg in an iron shell cracks among snowmen and jars of jam." width="1200" height="900" loading="lazy"></a><figcaption>Crack the iron shells</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-duo.png" download><img src="/assets/images/scrambleddragons/store/ipad-duo.jpg" alt="Level 8-10 in the Viking Fjord: two bearded goblins in horned helmets push two lines of eggs to one frying pan." width="1200" height="900" loading="lazy"></a><figcaption>Two goblins, one pan</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-launchers.png" download><img src="/assets/images/scrambleddragons/store/ipad-launchers.jpg" alt="The Launchers screen with seven sets of wings: Golden Dragon, Frost, Phoenix, Bat, Butterfly, Twin Dragon and Clockwork." width="1200" height="900" loading="lazy"></a><figcaption>Pick your wings</figcaption></figure>
+      <figure><a href="/assets/images/scrambleddragons/store/full/ipad-daily.png" download><img src="/assets/images/scrambleddragons/store/ipad-daily.jpg" alt="The title screen: a goblin chef rolls a line of dragon eggs to his frying pan, with buttons for the Daily Egg, Endless, the Album and more." width="1200" height="900" loading="lazy"></a><figcaption>A new egg hunt every day</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="assets-h">
+    <div class="section-head">
+      <span class="label">Assets</span>
+      <h2 id="assets-h">App icon</h2>
+    </div>
+    <div class="assets">
+      <img src="/assets/images/scrambleddragons/icon-512.png" alt="Scrambled Dragons app icon: a rainbow egg held up by golden dragon wings" width="128" height="128">
+      <div class="links">
+        <p><a href="/assets/images/scrambleddragons/icon-1024.png" download>Download the icon, 1024 x 1024 PNG</a></p>
+        <p><a href="/assets/images/scrambleddragons/icon-512.png" download>Download the icon, 512 x 512 PNG</a></p>
+        <p class="label" style="text-transform:none;letter-spacing:normal;font-size:14px">Screenshots are above. Contact below if you need anything else.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="copy-h">
+    <div class="section-head">
+      <span class="label">Ready to use</span>
+      <h2 id="copy-h">Descriptions</h2>
+    </div>
+    <div class="copyblocks">
+      <div class="copy">
+        <div class="copy-top"><span class="label">One line</span><button type="button" data-copy="c1">Copy</button></div>
+        <p id="c1">Scrambled Dragons is a match three egg shooter for iPhone and iPad where players hatch stolen dragon eggs before a goblin chef can fry them, across 100 levels and with no ads, ever.</p>
+      </div>
+      <div class="copy">
+        <div class="copy-top"><span class="label">Short paragraph</span><button type="button" data-copy="c2">Copy</button></div>
+        <p id="c2">In Scrambled Dragons, a goblin chef is rolling a line of stolen dragon eggs to his frying pan. Players slide a dragon-wing launcher along the bottom of the screen, shoot eggs into the line, and match three or more of a color to hatch them into baby dragons. Its 100 levels run through ten places, from the Goblin Kitchen to the Dragon Roost, each with its own boss in a silly hat. Combos, power-ups, mossy eggs, iron shells and sprinting goblins keep things lively, and there is a daily level, an endless mode with a leaderboard, and an album of 24 rare dragons. The first 30 levels are free, and one purchase opens the rest. There are no ads, no accounts and no tracking. Scrambled Dragons was built by independent developer Alexander Rohr.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="facts-h">
+    <div class="section-head">
+      <span class="label">The label</span>
+      <h2 id="facts-h">Fact sheet</h2>
+    </div>
+    <div class="facts">
+      <div class="fact"><span class="label">Developer</span><span>Alexander Rohr, independent</span></div>
+      <div class="fact"><span class="label">Platforms</span><span>iPhone and iPad, landscape</span></div>
+      <div class="fact"><span class="label">Requires</span><span>iOS 17.0 and iPadOS 17.0 or later</span></div>
+      <div class="fact"><span class="label">Version</span><span>1.0, coming soon</span></div>
+      <div class="fact"><span class="label">Category</span><span>Games, Puzzle</span></div>
+      <div class="fact"><span class="label">Price</span><span>Free download</span></div>
+      <div class="fact"><span class="label">Free</span><span>Stages 1 to 3 (30 levels), the Daily Egg and Endless</span></div>
+      <div class="fact"><span class="label">Full Game</span><span>Stages 4 to 10 and any levels added later, $2.99 one time, Family Sharing, no subscription</span></div>
+      <div class="fact"><span class="label">Launchers</span><span>Six optional looks, $0.99 each or $3.99 for all six. No effect on play</span></div>
+      <div class="fact"><span class="label">Content</span><span>100 levels, 10 places, 10 bosses, 24 rare dragons</span></div>
+      <div class="fact"><span class="label">Game Center</span><span>One leaderboard, for Endless. Optional sign-in</span></div>
+      <div class="fact"><span class="label">Privacy</span><span>No account, no ads, no analytics, no servers of its own. <a href="/scrambleddragons/privacy/">Privacy policy</a></span></div>
+      <div class="fact"><span class="label">Terms</span><span><a href="/scrambleddragons/terms/">Terms &amp; Conditions</a></span></div>
+      <div class="fact"><span class="label">Support</span><span><a href="/scrambleddragons/support/">Help and contact</a></span></div>
+      <div class="fact"><span class="label">Built with</span><span>Swift, SpriteKit, StoreKit 2 and GameKit, all art drawn in code</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="credits-h">
+    <div class="section-head">
+      <span class="label">Attribution</span>
+      <h2 id="credits-h">Credits</h2>
+    </div>
+    <div class="contact">
+      <p>Title music: &ldquo;Embers on the Flagstone&rdquo; by Kaazoom. The full list of music and sound credits will be here when the game is released.</p>
+      <p>Art: all drawn in code by the developer.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="logo-h">
+    <div class="section-head">
+      <span class="label">Developer</span>
+      <h2 id="logo-h">Rohr Software logo</h2>
+    </div>
+    <div class="contact">
+      <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+        <img src="/assets/images/logo/logo-512.png" alt="Rohr Software logo, a dragon eye" width="128" height="128">
+        <div style="display:grid;gap:10px;flex:1 1 280px">
+          <p>The logo of Rohr Software, Alexander Rohr's independent company and the developer of Scrambled Dragons. You are welcome to use it alongside coverage of Scrambled Dragons. Please don't recolor or stretch it.</p>
+          <p><a href="/assets/images/logo/logo.svg" download>Download SVG</a> · <a href="/assets/images/logo/logo-512.png" download>Download PNG, 512 x 512</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="contact-h">
+    <div class="section-head">
+      <span class="label">The kitchen door</span>
+      <h2 id="contact-h">Press contact</h2>
+    </div>
+    <div class="contact">
+      <p>For interviews, promo codes, or full-resolution assets:</p>
+      <p class="email">alex@rohrsoftware.dev</p>
+      <p class="label" style="text-transform:none;letter-spacing:normal;font-size:14px">Alexander is available to talk about building an ad-free arcade puzzle game as a solo developer, teaching a computer player to tune 100 levels, and drawing every piece of art in code.</p>
+    </div>
+  </section>
+
+  <footer>© 2026 Alexander Rohr.</footer>
+</div>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const el = document.getElementById(btn.dataset.copy);
+    const done = () => { btn.textContent = 'Copied'; setTimeout(() => btn.textContent = 'Copy', 1600); };
+    const fallback = () => {
+      const r = document.createRange(); r.selectNodeContents(el);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected, press ⌘C';
+    };
+    try {
+      navigator.clipboard.writeText(el.textContent).then(done, fallback);
+    } catch (e) { fallback(); }
+  });
+});
+</script>
+
+</body>
+</html>
